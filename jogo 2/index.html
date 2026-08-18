@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta 
+        name="viewport" 
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta 
+        name="description" 
+        content="Jogo da Cobrinha Supremo - um clássico jogo Snake desenvolvido em HTML, CSS e JavaScript."
+    >
+
+    <title>🐍 Jogo da Cobrinha Supremo</title>
+
+    <link rel="stylesheet" href="texture.css">
+</head>
+
+<body>
+
+    <main class="game-shell">
+
+        <!-- Cabeçalho -->
+        <header class="game-header">
+            <p class="subtitle">🎮 ARCADE CLASSIC</p>
+
+            <h1>
+                🐍 Jogo da Cobrinha
+                <span>Supremo</span>
+            </h1>
+
+            <p class="description">
+                Coma as frutas, cresça e tente bater o seu recorde!
+            </p>
+        </header>
+
+
+        <!-- Painel de informações -->
+        <section class="score-panel">
+
+            <div class="score-box">
+                <span class="score-label">PONTUAÇÃO</span>
+                <strong id="score">0</strong>
+            </div>
+
+            <div class="score-box">
+                <span class="score-label">RECORDE</span>
+                <strong id="highScore">0</strong>
+            </div>
+
+            <div class="score-box">
+                <span class="score-label">STATUS</span>
+                <strong id="gameStatus">Pronto</strong>
+            </div>
+
+        </section>
+
+
+        <!-- Área do jogo -->
+        <section class="game-area">
+
+            <div class="canvas-container">
+
+                <canvas 
+                    id="gameCanvas"
+                    width="400"
+                    height="400"
+                    aria-label="Área do jogo da cobrinha"
+                ></canvas>
+
+                <!-- Tela de Game Over -->
+                <div 
+                    id="gameOverScreen" 
+                    class="game-over hidden"
+                >
+                    <h2>💀 Game Over!</h2>
+
+                    <p>
+                        Sua pontuação:
+                        <strong id="finalScore">0</strong>
+                    </p>
+
+                    <button id="restartBtn">
+                        🔄 Jogar Novamente
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Controles -->
+        <section class="controls">
+
+            <button id="startBtn" class="primary-btn">
+                ▶️ Iniciar Jogo
+            </button>
+
+            <button id="pauseBtn" class="secondary-btn">
+                ⏸️ Pausar
+            </button>
+
+        </section>
+
+
+        <!-- Controles para celular -->
+        <section class="mobile-controls">
+
+            <button id="upBtn" class="direction-btn">
+                ⬆️
+            </button>
+
+            <div class="horizontal-controls">
+
+                <button id="leftBtn" class="direction-btn">
+                    ⬅️
+                </button>
+
+                <button id="downBtn" class="direction-btn">
+                    ⬇️
+                </button>
+
+                <button id="rightBtn" class="direction-btn">
+                    ➡️
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Instruções -->
+        <section class="instructions">
+
+            <h2>🎮 Como jogar</h2>
+
+            <p>
+                Use as <strong>setas do teclado</strong> para controlar
+                a cobrinha.
+            </p>
+
+            <p>
+                🍎 Coma a comida para ganhar pontos e crescer.
+            </p>
+
+            <p>
+                ⚠️ Não bata nas paredes nem no próprio corpo!
+            </p>
+
+        </section>
+
+
+        <!-- Navegação -->
+        <nav class="game-navigation">
+
+            <a 
+                class="other-game"
+                href="http://127.0.0.1:5500/jogo%201/index.html"
+            >
+                ❌ Jogar Jogo da Velha
+            </a>
+
+        </nav>
+
+
+        <!-- Rodapé -->
+        <footer>
+
+            <p>
+                🐍 Jogo da Cobrinha Supremo
+            </p>
+
+            <p>
+                Desenvolvido com HTML, CSS e JavaScript ❤️
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <!-- JavaScript -->
+    <script src="game.js"></script>
+
+</body>
+
+</html>
