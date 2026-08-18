@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mini Block Blast: encaixe as pecas, limpe linhas e bata seu recorde.">
+    <title>Mini Block Blast</title>
+    <link rel="stylesheet" href="testura.css">
+</head>
+<body>
+
+    <main class="game-shell">
+        <header class="game-header">
+            <p class="eyebrow">ARCADE DE BOLSO</p>
+            <h1>Mini <span>Block Blast</span></h1>
+            <p>Monte combinações, limpe linhas e deixe o tabuleiro respirar.</p>
+        </header>
+        <section class="score-board" aria-label="Placar">
+            <div><span>PONTOS</span><strong id="score">0</strong></div>
+            <div><span>RECORDE</span><strong id="high-score">0</strong></div>
+            <div><span>STATUS</span><strong id="status">Pronto</strong></div>
+        </section>
+        <section class="board-panel">
+            <div class="board-heading">
+                <h2>Tabuleiro</h2>
+                <button id="new-game-button" class="secondary-button" type="button">↻ Novo jogo</button>
+            </div>
+            <div id="grid" role="grid" aria-label="Tabuleiro 8 por 8"></div>
+        </section>
+        <section class="pieces-panel">
+            <div class="section-heading">
+                <h2>Escolha uma peça</h2>
+                <span id="hint">Clique em uma peça e depois em uma casa.</span>
+            </div>
+            <div id="pieces-container" aria-label="Peças disponíveis"></div>
+        </section>
+        <section id="game-over" class="game-over" hidden>
+            <div>
+                <p class="eyebrow">FIM DE JOGO</p>
+                <h2>Sem espaço desta vez.</h2>
+                <p>Você fez <strong id="final-score">0</strong> pontos.</p>
+                <button id="restart-button" class="primary-button" type="button">Jogar novamente</button>
+            </div>
+        </section>
+        <footer>Use o mouse, toque ou teclado para selecionar e encaixar as peças.</footer>
+    </main>
+
+    <script src="game3.js"></script>
+</body>
+</html>
